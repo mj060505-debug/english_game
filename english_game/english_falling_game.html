@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>중1 영어 단어 게임</title>
+
+<style>
+body {
+  font-family: Arial;
+  text-align: center;
+  background: #f0f8ff;
+}
+
+#game {
+  position: relative;
+  width: 400px;
+  height: 500px;
+  margin: 20px auto;
+  border: 2px solid #333;
+  background: white;
+  overflow: hidden;
+}
+
+#word {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  font-size: 32px;
+  font-weight: bold;
+}
+
+/* ✅ 보기 가로 정렬 */
+.choices {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.choices button {
+  width: 120px;
+  padding: 10px;
+  font-size: 16px;
+}
+
+#score {
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+#result {
+  margin-top: 15px;
+}
+
+.wrong {
+  color: red;
+  font-size: 40px;
+}
+
+.correct {
+  color: green;
+  font-size: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<h2>🌧️ 중1 영어 단어 떨어지는 게임</h2>
+
+<div id="game">
+  <div id="word"></div>
+</div>
+
+<div class="choices"></div>
+<div id="score"></div>
+<div id="result"></div>
+
+<!-- ✅ JS 파일 연결 -->
+<script src="english_falling_game.js"></script>
+
+</body>
+</html>
